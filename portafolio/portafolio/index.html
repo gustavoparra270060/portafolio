@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio · Gustavo Parra</title>
+  <meta name="description" content="Portafolio de desarrollo web con proyectos de HTML, CSS, JavaScript y React.">
+  <meta name="theme-color" content="#0f1420">
+  <meta property="og:title" content="Portafolio · Gustavo Parra">
+  <meta property="og:description" content="Proyectos web, tecnologías y contacto.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio"><span class="brand__dot" aria-hidden="true"></span><span id="brand-name"></span></a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="sr-only">Abrir menú</span>
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav id="nav" class="nav" aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre maiself</a>
+        <a href="#proyectos">Proyectos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <div class="container hero__inner">
+        <p class="eyebrow" data-aos="fade-up">Hola, soy Gustavo</p>
+        <h1 id="hero-name" data-aos="fade-up" data-aos-delay="100"></h1>
+        <p class="hero__role" data-aos="fade-up" data-aos-delay="200"><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+        <p id="hero-tagline" class="hero__tagline" data-aos="fade-up" data-aos-delay="300"></p>
+        <div class="hero__actions" data-aos="fade-up" data-aos-delay="400">
+          <a class="btn" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn--ghost" href="#contacto">Contáctame</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section">
+      <div class="container about">
+        <div data-aos="fade-right">
+          <h2>Sobre mí</h2>
+          <div id="about-text" class="about__text"></div>
+        </div>
+        <dl class="stats" data-aos="fade-left">
+          <div class="stat"><dt>Proyectos</dt><dd id="stat-projects">0</dd></div>
+          <div class="stat"><dt>Tecnologías</dt><dd id="stat-tech">0</dd></div>
+          <div class="stat"><dt>Repositorios</dt><dd id="stat-repos">0</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section section--alt">
+      <div class="container">
+        <div class="section__head" data-aos="fade-up">
+          <h2>Proyectos</h2>
+          <p>Lo que he construido. Filtra por tecnología.</p>
+        </div>
+        <ul id="filters" class="filters" aria-label="Filtrar proyectos por tecnología"></ul>
+        <div id="projects-status" class="status" role="status" aria-live="polite" hidden></div>
+        <ul id="projects-list" class="projects"></ul>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container contact" data-aos="fade-up">
+        <h2>Trabajemos</h2>
+        <p>Aqui estan mis proyectos.</p>
+        <div class="hero__actions">
+          <a id="contact-mail" class="btn" href="#contacto" hidden>Enviar correo</a>
+          <a class="btn btn--ghost" data-github href="#contacto" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> <span id="footer-name"></span></p>
+      <a data-github href="#inicio" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+
+   <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  
+</body>
+</html>
